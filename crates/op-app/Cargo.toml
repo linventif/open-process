@@ -48,4 +48,4 @@ js-sys = "0.3"
 web-sys = { version = "0.3", features = ["Window", "Location", "Document", "Element", "HtmlCanvasElement", "HtmlAnchorElement", "Blob", "BlobPropertyBag", "Url", "Storage"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
-egui_kittest = { version = "0.37", features = ["eframe", "wgpu", "snapshot"] }
+egui_kittest = { version = "0.38", features = ["eframe", "wgpu", "snapshot"] }
