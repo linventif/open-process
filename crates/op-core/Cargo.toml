@@ -12,4 +12,4 @@ serde_json.workspace = true
 quick-xml.workspace = true
 mermaid-svg = "0.7"
 # Read XLSX event and sales worksheets in memory on native and WebAssembly targets.
-calamine = { version = "0.38", default-features = false }
+calamine = { version = "0.39", default-features = false }
